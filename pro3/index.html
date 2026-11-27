@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+<label id="un">Username:</label>
+<input type="text" id="username"><br><br>
+
+<label id="ps">Password:</label>
+<input type="password" id="password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<p id="loginMsg"></p>
+
+<hr>
+
+<h2>Student Registration Form</h2>
+
+<form id="studentForm">
+
+<label class="name">Student Name:</label>
+<input type="text" id="name" required><br><br>
+
+<label class="email">Email:</label>
+<input type="email" id="email" required><br><br>
+
+<label class="age">Age:</label>:
+<input type="number" id="age" required><br><br>
+
+<label class="phone">Phone:</label>
+<input type="text" id="phone" required><br><br>
+
+<label class="dob">DOB:</label>
+<input type="date" id="dob" required><br><br>
+
+<label class="gender">Gender:</label>
+<select id="gender" required>
+    <option value="">Select Gender</option>
+    <option>Male</option>
+    <option>Female</option>
+    <option>Other</option>
+</select><br><br>
+
+<label class="dept">Department:</label>
+<select id="dept" required>
+    <option value="">Select Department</option>
+    <option>CSE</option>
+    <option>IT</option>
+    <option>ECE</option>
+    <option>EEE</option>
+    <option>MECH</option>
+</select><br><br>
+
+<label class="event">Event:</label>
+<select id="event" required>
+    <option value="">Select Event</option>
+    <option>Workshop</option>
+    <option>Technical Quiz</option>
+    <option>Paper Presentation</option>
+    <option>Coding</option>
+</select><br><br>
+
+<label class="address">Address:</label>
+<textarea id="address" required></textarea><br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<h3 id="result"></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>

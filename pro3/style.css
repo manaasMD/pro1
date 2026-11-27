@@ -1,0 +1,113 @@
+
+body {
+    font-family: Arial;
+    background-color: lightblue;
+    text-align: center;
+}
+
+h2 {
+    color: darkblue;
+    text-shadow: 2px 4px 2px red;
+}
+#un{
+    text-shadow: 4px 4px 4px blue ;
+}
+#username{
+    border-color: red;
+}
+#ps{
+    text-shadow: 4px 4px 4px blue;
+}
+#password{
+    border-color: red;
+}
+.name{
+    text-shadow: 3px 3px 3px aqua;
+}
+#name{
+    border-color: red;
+    text-shadow: 3px 3px 3px aqua;
+}
+.email{
+    text-shadow: 3px 3px 3px aqua;
+}
+#email{
+    border-color: red;
+    text-shadow: 3px 3px 3px aqua;
+}
+.age{
+    text-shadow: 3px 3px 3px aqua;
+}
+#age{
+    border-color: red;
+    text-shadow: 3px 3px 3px aqua;
+}
+.phone{
+    text-shadow: 3px 3px 3px aqua;
+}
+#phone{
+    border-color: red;
+    text-shadow: 3px 3px 3px aqua;
+}
+.dob{
+    text-shadow: 3px 3px 3px aqua;
+}
+#dob{
+    border-color: red;
+}
+.gender{
+    text-shadow: 3px 3px 3px aqua;
+}
+#gender{
+    border-color: red;
+}
+.dept{
+    text-shadow: 3px 3px 3px aqua;
+}
+#dept{
+    border-color: red;
+}
+.event{
+    text-shadow: 3px 3px 3px aqua;
+}
+#event{
+    border-color: red;
+}
+.address{
+    text-shadow: 3px 3px 3px aqua;
+}
+#address{
+    border-color: red;
+}
+
+
+form {
+    background-color: white;
+    width: 350px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin: 5px;
+    width: 200px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+#result {
+    color: green;
+}
