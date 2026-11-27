@@ -1,0 +1,92 @@
+
+body {
+    background-color: lightgray;
+    font-family: Arial;
+}
+
+.main {
+    width: 800px;
+    height: 500px;
+    background-color: white;
+    margin: 50px auto;
+    display: flex;
+}
+
+/* Left side */
+
+.left {
+    width: 250px;
+    background-color: #26364a;
+    color: white;
+    padding: 15px;
+}
+
+.person {
+    background-color: #40536b;
+    padding: 10px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.person:hover {
+    background-color: #526b87;
+}
+
+/* Right side */
+
+.right {
+    width: 550px;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: white;
+    padding: 10px;
+    border-bottom: 1px solid gray;
+}
+
+.header p {
+    color: green;
+}
+
+.chat {
+    height: 350px;
+    background-color: #f1f1f1;
+    padding: 15px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.receive {
+    background-color: white;
+    padding: 10px;
+    width: fit-content;
+    border-radius: 10px;
+}
+
+.send {
+    background-color: lightblue;
+    padding: 10px;
+    width: fit-content;
+    border-radius: 10px;
+    margin-left: auto;
+}
+
+.bottom {
+    display: flex;
+    padding: 10px;
+}
+
+input {
+    width: 80%;
+    padding: 10px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+}

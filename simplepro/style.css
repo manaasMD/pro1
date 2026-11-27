@@ -1,0 +1,35 @@
+body{
+    background-image: url(sathya1.jpg);
+    background-repeat:no-repeat;
+    justify-content: flex;
+    background-size: cover;
+}
+.img{
+    text-align: center;
+}
+.head1{
+    text-align: center;
+    color: aliceblue;
+    gap: 20px;
+    text-shadow: 5px 5px 6px red;
+}
+.head2{
+    text-align: center;
+    text-shadow: 5px 6px 7px red;
+}
+.head3{
+    text-align: center;
+    text-shadow: 8px 8px 9px blue;
+    font-size: 20px;
+}
+.grid1{
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    color: crimson;
+    gap: 20px;
+    padding-top: 10px;
+    border: 10px;
+    margin-left: 50px;
+    font-size: 25px;
+    font-weight: 300;
+}

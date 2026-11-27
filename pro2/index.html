@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Chat Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main">
+
+        <div class="left">
+            <h2>My Chat</h2>
+
+            <div class="person" onclick="openChat('Arun')">
+                <h3>Arun</h3>
+                <p>Hi, how are you?</p>
+            </div>
+
+            <div class="person" onclick="openChat('Rahul')">
+                <h3>Rahul</h3>
+                <p>Good morning</p>
+            </div>
+
+            <div class="person" onclick="openChat('Priya')">
+                <h3>Priya</h3>
+                <p>See you soon</p>
+            </div>
+        </div>
+
+        <div class="right">
+
+            <div class="header">
+                <h2 id="name">Arun</h2>
+                <p>Online</p>
+            </div>
+
+            <div class="chat" id="chat">
+                <p class="receive">Hello!</p>
+                <p class="send">Hi! How are you?</p>
+                <p class="receive">I am fine.</p>
+            </div>
+
+            <div class="bottom">
+                <input type="text" id="msg"
+                    placeholder="Type your message">
+
+                <button onclick="send()">Send</button>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
